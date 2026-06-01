@@ -1,0 +1,2 @@
+# Este proyecto utiliza únicamente la librería estándar de Python.
+# No se requieren dependencias externas de pip.
